@@ -25,7 +25,9 @@ By İlker Ayman · Native Swift apps · Notarized by Apple
 
 ### BadiApps
 
-Five small superpowers in one menu-bar app: **window tiling** with your own templates, **cut & paste in Finder**, **folder & archive preview** (ZIP, DMG, ISO, RAR, 7z…), **pointer locator** with 9 effects and a **smart Dock**.
+Five small superpowers in one menu-bar app: **window tiling** with your own templates, **cut & paste in Finder**, **folder & archive preview**, **pointer locator** with 9 effects and a **smart Dock**.
+
+Press <kbd>Space</kbd> on a **ZIP, DMG, ISO, RAR, 7z, tar, gz/bz2/xz or PKG** file and BadiApps lists what's inside, without extracting or mounting it. It includes everything Super Preview Plus does.
 
 <a href="https://badiapps.com"><img src="assets/badiapps-banner.jpg" alt="BadiApps"></a>
 
@@ -43,7 +45,7 @@ brew install --cask badiapps/tap/badiapps
 
 ### Super Preview Plus
 
-Press <kbd>Space</kbd> on a folder, ZIP, DMG or ISO in Finder and see what's inside, without opening, extracting or mounting it. Plus a pointer locator for big screens.
+Press <kbd>Space</kbd> on a folder, ZIP, DMG or ISO in Finder and see what's inside, without opening, extracting or mounting it. Plus a pointer locator for big screens. The Mac App Store edition of BadiApps' Folder Preview and Pointer Locator.
 
 <a href="https://badiapps.com/superpreview/"><img src="assets/superpreview-plus-shot.jpg" alt="Super Preview Plus"></a>
 
